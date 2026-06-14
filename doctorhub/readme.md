@@ -13,6 +13,9 @@ A full-stack healthcare consultation and patient history management system built
 - Patient-doctor messaging
 - Admin analytics dashboard
 
+- live link :
+- https://doctor-hub-theta.vercel.app
+
 ## Tech Stack
 
 | Layer | Technology |
